@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "DATERAQUEST 2.0 Machine Learning Competition: Plant Image Classification from Scratch (Preliminary Round Solution, Top 19% Private Leaderboard)"
+type: software
+authors:
+  - family-names: "Pamenan"
+    given-names: "Havid Jibril"
+    orcid: "https://orcid.org/0009-0004-3033-8368"
+  - family-names: "Khalifiyah"
+    given-names: "Lu'lu'atul"
+repository-code: "https://github.com/havidjibril-dev/dateraquest-2.0-machine-learning-competition"
+license: MIT
+version: "1.0"
+date-released: "2026-12-14"
+keywords:
+  - "DATERAQUEST 2.0"
+  - "DATERAQUEST 2.0 Machine Learning Competition"
+  - "MLC DATERAQUEST"
+  - "ITERA"
+  - "Kaggle"
+  - "plant species classification"
+  - "training from scratch"
+  - "domain adaptation"
+  - "FixMatch"
+  - "self-training"
+abstract: "Preliminary round solution of team AKUN FOKUS SKRIPSI (DQ2600042) for the DATERAQUEST 2.0 Machine Learning Competition on Kaggle (Institut Teknologi Sumatera), finishing in the Top 19% of the private leaderboard. Thirty plant species from Kebun Raya ITERA are classified with an ensemble of ResNet-50D, SE-ResNeXt-26D and ResNet-26D trained from scratch, a full-GPU augmentation pipeline, AdaBN, prior balancing and iterative FixMatch self-training on the test domain with an ensemble anchor."
